@@ -1,0 +1,5 @@
+{
+  "name": "Divine Wellness Feedback",
+  "description": "Smart review management system for Divine Wellness ENT that routes 5-star reviews to Google and captures others internally.",
+  "requestFramePermissions": []
+}
